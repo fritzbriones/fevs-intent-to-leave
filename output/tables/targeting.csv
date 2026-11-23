@@ -1,0 +1,7 @@
+model,top_share,capture_rate,precision,lift
+Logistic regression,0.1,0.2863,0.72,2.8627
+Logistic regression,0.2,0.4834,0.6078,2.4168
+Logistic regression,0.3,0.6264,0.5252,2.0881
+Random forest,0.1,0.2801,0.7045,2.8011
+Random forest,0.2,0.4788,0.6022,2.3941
+Random forest,0.3,0.6251,0.524,2.0835

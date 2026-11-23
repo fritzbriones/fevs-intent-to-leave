@@ -1,0 +1,21 @@
+decile,predicted,observed,n,model
+0,0.0359,0.04,10000,Logistic regression
+1,0.0634,0.0645,10000,Logistic regression
+2,0.0915,0.0882,10000,Logistic regression
+3,0.1232,0.1176,10000,Logistic regression
+4,0.1609,0.1585,10000,Logistic regression
+5,0.2079,0.2009,10000,Logistic regression
+6,0.2682,0.2699,10000,Logistic regression
+7,0.3532,0.3598,10000,Logistic regression
+8,0.4857,0.4957,10000,Logistic regression
+9,0.7249,0.72,10000,Logistic regression
+0,0.0502,0.0359,10000,Random forest
+1,0.0779,0.061,10000,Random forest
+2,0.1045,0.0848,10000,Random forest
+3,0.1348,0.1143,10000,Random forest
+4,0.1737,0.1571,10000,Random forest
+5,0.2226,0.2092,10000,Random forest
+6,0.2834,0.2807,10000,Random forest
+7,0.3609,0.3678,10000,Random forest
+8,0.4651,0.4998,10000,Random forest
+9,0.6412,0.7045,10000,Random forest

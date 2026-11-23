@@ -1,0 +1,28 @@
+variable,test,statistic,p_value,effect_size,effect_measure,mean_stay,mean_leave,p_holm
+supervisor_status,Rao-Scott chi-square (F),118.072426965246,5.49256564923159e-52,0.0257371491375493,Cramer's V,,,5.49256564923159e-52
+age_group,Rao-Scott chi-square (F),1467.4968113739,0,0.0932650807661786,Cramer's V,,,0
+tenure,Rao-Scott chi-square (F),1088.25226590453,0,0.095144918321244,Cramer's V,,,0
+sex,Rao-Scott chi-square (F),753.437991004575,0,0.0658656106329768,Cramer's V,,,0
+telework,Rao-Scott chi-square (F),887.949546891632,0,0.102766995750463,Cramer's V,,,0
+military,Rao-Scott chi-square (F),720.782910517531,1.12380800995422e-308,0.0646652108490748,Cramer's V,,,1.14635017135547e-308
+disability,Rao-Scott chi-square (F),1080.79481047451,0,0.0799199024683295,Cramer's V,,,0
+race,Rao-Scott chi-square (F),378.708108805936,0,0.0668854636651403,Cramer's V,,,0
+hispanic,Rao-Scott chi-square (F),300.031058264268,5.4688445507828e-131,0.0425676311717749,Cramer's V,,,1.09376891015656e-130
+supervisor,Design-based t-test,-161.205883429533,0,-0.676911112657293,Cohen's d (leave - stay),4.42374422939617,3.76684153850461,0
+supervisor,"Design-based Wilcoxon / Mann-Whitney (n = 50,000)",-51.9765781870977,0,-0.364455534193687,Rank-biserial r (leave vs stay),4.42374422939617,3.76684153850461,0
+senior_leaders,Design-based t-test,-201.397552202897,0,-0.813608805355694,Cohen's d (leave - stay),3.89897303287137,3.06475406726866,0
+senior_leaders,"Design-based Wilcoxon / Mann-Whitney (n = 50,000)",-63.873903261134,0,-0.435434272533134,Rank-biserial r (leave vs stay),3.89897303287137,3.06475406726866,0
+intrinsic_work,Design-based t-test,-212.603590465053,0,-0.867501488624594,Cohen's d (leave - stay),4.1536264692682,3.42013014550714,0
+intrinsic_work,"Design-based Wilcoxon / Mann-Whitney (n = 50,000)",-69.5498611460044,0,-0.462487233522043,Rank-biserial r (leave vs stay),4.1536264692682,3.42013014550714,0
+pay_satisfaction,Design-based t-test,-181.105282106261,0,-0.718973181159013,Cohen's d (leave - stay),3.73049565458432,2.87652389025908,0
+pay_satisfaction,"Design-based Wilcoxon / Mann-Whitney (n = 50,000)",-55.5973803106425,0,-0.37651397083181,Rank-biserial r (leave vs stay),3.73049565458432,2.87652389025908,0
+recognition,Design-based t-test,-201.725405938068,0,-0.807347124452308,Cohen's d (leave - stay),3.80795320285086,2.87596267683215,0
+recognition,"Design-based Wilcoxon / Mann-Whitney (n = 50,000)",-62.9704277279758,0,-0.419045849635061,Rank-biserial r (leave vs stay),3.80795320285086,2.87596267683215,0
+involvement,Design-based t-test,-208.881530875387,0,-0.827860681026465,Cohen's d (leave - stay),3.75012088313621,2.8449828179653,0
+involvement,"Design-based Wilcoxon / Mann-Whitney (n = 50,000)",-63.0144406097273,0,-0.426835033157582,Rank-biserial r (leave vs stay),3.75012088313621,2.8449828179653,0
+workload_ok,Design-based t-test,-151.037808671766,0,-0.595525496861492,Cohen's d (leave - stay),3.77825110011313,3.0631144378405,0
+workload_ok,"Design-based Wilcoxon / Mann-Whitney (n = 50,000)",-45.5961141097848,0,-0.312728897782138,Rank-biserial r (leave vs stay),3.77825110011313,3.0631144378405,0
+skill_development,Design-based t-test,-180.867036661671,0,-0.743932418546915,Cohen's d (leave - stay),4.11635272145905,3.31411008627681,0
+skill_development,"Design-based Wilcoxon / Mann-Whitney (n = 50,000)",-57.1727186040585,0,-0.37767058643276,Rank-biserial r (leave vs stay),4.11635272145905,3.31411008627681,0
+job_satisfaction,Design-based t-test,-267.780576452439,0,-1.1150300752547,Cohen's d (leave - stay),4.1540590848517,3.00498760105888,0
+job_satisfaction,"Design-based Wilcoxon / Mann-Whitney (n = 50,000)",-86.7934597682498,0,-0.544322420378868,Rank-biserial r (leave vs stay),4.1540590848517,3.00498760105888,0

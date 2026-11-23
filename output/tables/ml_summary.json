@@ -1,0 +1,48 @@
+{
+  "sample_n": 100000,
+  "base_rate": 0.25151,
+  "cv": [
+    {
+      "model": "Logistic regression",
+      "fold_mean": 4.5,
+      "fold_std": 3.0277,
+      "roc_auc_mean": 0.7956,
+      "roc_auc_std": 0.0031,
+      "pr_auc_mean": 0.594,
+      "pr_auc_std": 0.0065,
+      "brier_mean": 0.1445,
+      "brier_std": 0.001,
+      "roc_auc_ci_low": 0.7937,
+      "roc_auc_ci_high": 0.7975,
+      "pr_auc_ci_low": 0.59,
+      "pr_auc_ci_high": 0.5981,
+      "brier_ci_low": 0.1439,
+      "brier_ci_high": 0.1451,
+      "base_rate": 0.2515
+    },
+    {
+      "model": "Random forest",
+      "fold_mean": 4.5,
+      "fold_std": 3.0277,
+      "roc_auc_mean": 0.7976,
+      "roc_auc_std": 0.003,
+      "pr_auc_mean": 0.5893,
+      "pr_auc_std": 0.007,
+      "brier_mean": 0.1456,
+      "brier_std": 0.0009,
+      "roc_auc_ci_low": 0.7958,
+      "roc_auc_ci_high": 0.7994,
+      "pr_auc_ci_low": 0.5849,
+      "pr_auc_ci_high": 0.5936,
+      "brier_ci_low": 0.145,
+      "brier_ci_high": 0.1461,
+      "base_rate": 0.2515
+    }
+  ],
+  "rf_minus_logistic_auc": {
+    "auc_diff_mean": 0.002037651494186443,
+    "auc_diff_min": 0.0010306896098359886,
+    "auc_diff_max": 0.0028711764151232444
+  },
+  "spearman_shap_vs_logistic_drivers": 0.8095238095238095
+}

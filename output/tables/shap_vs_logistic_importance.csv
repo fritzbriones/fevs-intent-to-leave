@@ -1,0 +1,17 @@
+group,mean_abs_shap,abs_std_coef,rank_shap,rank_logistic
+intrinsic_work,0.04777,0.31965,1.0,4.0
+pay_satisfaction,0.03385,0.34019,2.0,3.0
+involvement,0.03068,0.21485,3.0,6.0
+senior_leaders,0.0306,0.2046,4.0,7.0
+recognition,0.02531,0.11697,5.0,12.0
+supervisor,0.01924,0.13148,6.0,11.0
+skill_development,0.01862,0.06603,7.0,16.0
+workload_ok,0.01699,0.13428,8.0,10.0
+tenure,0.01314,0.25179,9.0,5.0
+agency,0.01152,3.01984,10.0,1.0
+age_group,0.01104,0.17152,11.0,8.0
+military,0.00933,0.16084,12.0,9.0
+telework,0.00913,0.5643,13.0,2.0
+sex,0.00535,0.09512,14.0,14.0
+disability,0.00485,0.07069,15.0,15.0
+supervisor_status,0.00114,0.1117,16.0,13.0
