@@ -1,5 +1,7 @@
 # Why Federal Employees Plan to Leave: Attrition-Risk Analysis of the 2024 FEVS
 
+> 📝 **[Read the one-page decision memo](DECISION_MEMO.md)**: the recommendation, expected impact, risks and next step for decision-makers.
+
 **Business question:** which employee characteristics and workplace experiences are associated with federal employees planning to leave their organization, and where should agencies act first?
 
 **Data:** OPM's **2024 Federal Employee Viewpoint Survey** (FEVS) public release file. It has **674,207 real respondents** across the U.S. federal workforce (41% response rate) and survey weights that represent 1.65 million employees.
